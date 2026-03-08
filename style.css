@@ -1,0 +1,29 @@
+
+.ring{
+    /* Makes a ring by creating a solid gradient circle then applying a mask over the center*/
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    /* Give the ring the orange-yellow gradient seen in reference image*/
+    background: linear-gradient(to right, rgba(223,68,38), rgba(243,164,46));
+
+    /* Trick to make a center transparent center to the ring */
+    -webkit-mask: radial-gradient(circle, transparent 40%, black 41%);
+            mask: radial-gradient(circle, transparent 40%, black 41%);
+}
+
+.hero{
+    /* linear-gradient trick to add brightness filter on the background image */
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+    /* This trick only applies to image and doesn't apply to elements in the same section like a filter would*/
+    url('img/bg.jpeg');
+    background-size: cover;
+    background-position: center;
+    /* Rounded bottom to match template */
+    border-bottom-left-radius:60% 100px;
+    border-bottom-right-radius:60% 100px;
+}
+
+.grad{
+    background: linear-gradient(to right, rgba(223, 68, 38), rgba(243, 164, 46)); border: none;
+}
